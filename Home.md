@@ -3,6 +3,6 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
 1. [Installation](installation)
 2. [Configuration](configuration)
 3. [Creating Repositories](creating-repositories)
-4. [Caching Repositories](caching-repositories)
+4. [Basic Usage](basic-usage)
 
 
