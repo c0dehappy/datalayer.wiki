@@ -79,7 +79,7 @@ WHERE price > 0.01 OR id > 999;
 
 ## Is Greater Than Equal To
 
-A operator that represents difference.
+A operator that represents the field's value is greater than equal to another value.
 
 #### Sintax
 
