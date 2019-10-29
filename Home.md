@@ -16,6 +16,7 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
    * [having](having)
 8. Response
    * [Output](output)
-   * [Aggregation](aggregation-results)
+   * [Aggregation](aggregation)
+   * [Caching](caching)
 
 
