@@ -5,6 +5,7 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
 3. [Creating Repositories](creating-repositories)
 4. [Basic Usage](basic-usage)
 5. Operators
-  * [Is Equal To Or Not](is-equal-to-or-not)
+   * [Is Equal To Or Not](is-equal-to-or-not)
+   * [Is Between To Or Not](is-between-to-or-not)
 
 
