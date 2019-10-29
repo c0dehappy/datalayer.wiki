@@ -55,7 +55,7 @@ SQL's Representation:
 WHERE email = 'joedoe@gmail.com' OR email = 'test@test.com'
 ```
 
-#### Example 3
+#### Example 4
 
 PHP's way:
 
