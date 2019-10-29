@@ -4,5 +4,6 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
 2. [Configuration](configuration)
 3. [Creating Repositories](creating-repositories)
 4. [Basic Usage](basic-usage)
+5. [Operators](operators)
 
 
