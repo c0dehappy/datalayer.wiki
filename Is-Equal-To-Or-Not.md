@@ -5,7 +5,7 @@
 
 ## Is Equal To
 
-A operator that represents equalty.
+A operator that represents equality.
 
 #### Sintax
 
@@ -79,7 +79,7 @@ WHERE email IN ('joedoe@gmail.com', 'test@test.com') OR age = 18;
 
 ## Is Not Equal To
 
-A operator that represents differents of.
+A operator that represents difference.
 
 #### Sintax
 
