@@ -13,7 +13,7 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
 6. [Sorting](order-by)
 7. Summarized
    * [Group By](group-by)
-   * [having](having)
+   * [Having](having)
 8. Response
    * [Output](output)
    * [Aggregation](aggregation)
