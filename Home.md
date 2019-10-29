@@ -7,5 +7,6 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
 5. Operators
    * [Is Equal To Or Not](is-equal-to-or-not)
    * [Is Between To Or Not](is-between-to-or-not)
+   * [Like Or Not](like-or-not)
 
 
