@@ -14,8 +14,8 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
       * [Is Equal To Or Not](is-equal-to-or-not)
       * [Is Between To Or Not](is-between-to-or-not)
       * [Like Or Not](like-or-not)
-      * [Greater Than Equal To](greater-than-equal-to)
-      * [Less Than Equal To](less-than-equal-to)
+      * [Is Greater Than Equal To](is-greater-than-equal-to)
+      * [Is Less Than Equal To](is-less-than-equal-to)
       * [Is Null Or Not](is-null-or-not)
    * [Sorting](order-by)
    * Summarized
