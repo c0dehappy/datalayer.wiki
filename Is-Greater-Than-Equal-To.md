@@ -38,7 +38,7 @@ WHERE age > 18;
 PHP's way:
 
 ```php
-$repository->after('price', 1.99);
+$repository->gt('price', 1.99);
 ```
 
 SQL's Representation:
