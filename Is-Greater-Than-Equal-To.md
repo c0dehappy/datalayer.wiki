@@ -133,7 +133,7 @@ $repository->isGreaterThanEqualTo('price', 100)
 SQL's Representation:
 
 ```sql
-WHERE price >= 100 AND quantity >= 999;
+WHERE price >= 100 OR quantity >= 999;
 ```
 
 #### Example 4
