@@ -71,7 +71,7 @@ WHERE name LIKE '%oe%';
 
 ## Not Like
 
-A operator that represents difference.
+The opposite of `LIKE`.
 
 #### Sintax
 
