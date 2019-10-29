@@ -1,22 +1,22 @@
 #### Operators
 
-* [Greater Than](#is-greater-than)
-* [Greater Than Equal To](#is-greater-than-equal-to)
+* [Is Greater Than](#is-greater-than)
+* [Is Greater Than Equal To](#is-greater-than-equal-to)
 
-## Greater Than
+## Is Greater Than
 
-A operator that represents the field's value greater than.
+A operator that represents the field's value is greater than another value.
 
 #### Sintax
 
 ```php
-public function equals(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function isGreaterThan(string $column, string|int|float $value): ConditionInterface;
 ```
 
 #### Alias
 
 ```php
-public function isEqualTo(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function gt(string $column, string|int|float $value): ConditionInterface;
 ```
 
 #### Example 1
@@ -24,13 +24,13 @@ public function isEqualTo(string $column, string|array|int|bool|float $value): C
 PHP's way:
 
 ```php
-$repository->equals('product_id', 123);
+$repository->isGreaterThan('age', 18);
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE product_id = 123;
+WHERE age > 18;
 ```
 
 #### Example 2
@@ -38,13 +38,13 @@ WHERE product_id = 123;
 PHP's way:
 
 ```php
-$repository->isEqualTo('user_id', [1, 2, 3]);
+$repository->after('price', 1.99);
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE user_id IN (1, 2, 3);
+WHERE price > 1.99;
 ```
 
 #### Example 3
@@ -52,14 +52,14 @@ WHERE user_id IN (1, 2, 3);
 PHP's way:
 
 ```php
-$repository->equals('email', 'joedoe@gmail.com')
-    ->orEquals('email', 'test@test.com');
+$repository->isGreaterThan('age', 18)
+    ->orIsGreaterThan('birth_date', '2019-10-02');
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE email = 'joedoe@gmail.com' OR email = 'test@test.com';
+WHERE age > 18 OR birth_date > '2019-10-02';
 ```
 
 #### Example 4
@@ -67,30 +67,30 @@ WHERE email = 'joedoe@gmail.com' OR email = 'test@test.com';
 PHP's way:
 
 ```php
-$repository->isEqualTo('email', ['joedoe@gmail.com', 'test@test.com'])
-    ->orIsEqualTo('age', 18);
+$repository->gt('price', 0.01)
+    ->orGt('id', 999);
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE email IN ('joedoe@gmail.com', 'test@test.com') OR age = 18;
+WHERE price > 0.01 OR id > 999;
 ```
 
-## Is Not Equal To
+## Is Greater Than Equal To
 
 A operator that represents difference.
 
 #### Sintax
 
 ```php
-public function notEquals(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function isGreaterThanEqualTo(string $column, string|int|float $value): ConditionInterface;
 ```
 
 #### Alias
 
 ```php
-public function isNotEqualTo(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function gte(string $column, string|int|float $value): ConditionInterface;
 ```
 
 #### Example 1
@@ -98,13 +98,13 @@ public function isNotEqualTo(string $column, string|array|int|bool|float $value)
 PHP's way:
 
 ```php
-$repository->notEquals('category_id', 456);
+$repository->isGreaterThanEqualTo('id', 10);
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE category_id <> 456;
+WHERE id >= 10;
 ```
 
 #### Example 2
@@ -112,13 +112,13 @@ WHERE category_id <> 456;
 PHP's way:
 
 ```php
-$repository->isNotEqualTo('user_id', [1, 2, 3]);
+$repository->gte('size', 999);
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE user_id NOT IN (1, 2, 3);
+WHERE size >= 999;
 ```
 
 #### Example 3
@@ -126,14 +126,14 @@ WHERE user_id NOT IN (1, 2, 3);
 PHP's way:
 
 ```php
-$repository->notEquals('email', 'joedoe@gmail.com')
-    ->notEquals('email', 'test@test.com');
+$repository->isGreaterThanEqualTo('price', 100)
+    ->orIsGreaterThanEqualTo('quantity', 999);
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE email <> 'joedoe@gmail.com' AND email <> 'test@test.com';
+WHERE price >= 100 AND quantity >= 999;
 ```
 
 #### Example 4
@@ -141,13 +141,13 @@ WHERE email <> 'joedoe@gmail.com' AND email <> 'test@test.com';
 PHP's way:
 
 ```php
-$repository->isNotEqualsTo('email', ['joedoe@gmail.com', 'test@test.com'])
-    ->orIsNotEqualTo('age', 18);
+$repository->gte('score', 1000)
+    ->orGte('age', 18);
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE email NOT IN ('joedoe@gmail.com', 'test@test.com') OR age <> 18;
+WHERE score >= 1000 OR age >= 18;
 ```
 
