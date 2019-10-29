@@ -30,7 +30,7 @@ $repository->equals('product_id', 123);
 SQL's Representation:
 
 ```sql
-WHERE product_id = 123
+WHERE product_id = 123;
 ```
 
 #### Example 2
@@ -44,7 +44,7 @@ $repository->isEqualTo('user_id', [1, 2, 3]);
 SQL's Representation:
 
 ```sql
-WHERE user_id IN (1, 2, 3)
+WHERE user_id IN (1, 2, 3);
 ```
 
 #### Example 3
@@ -59,7 +59,7 @@ $repository->equals('email', 'joedoe@gmail.com')
 SQL's Representation:
 
 ```sql
-WHERE email = 'joedoe@gmail.com' OR email = 'test@test.com'
+WHERE email = 'joedoe@gmail.com' OR email = 'test@test.com';
 ```
 
 #### Example 4
@@ -104,7 +104,7 @@ $repository->notEquals('category_id', 456);
 SQL's Representation:
 
 ```sql
-WHERE category_id <> 456
+WHERE category_id <> 456;
 ```
 
 #### Example 2
@@ -118,7 +118,7 @@ $repository->isNotEqualTo('user_id', [1, 2, 3]);
 SQL's Representation:
 
 ```sql
-WHERE user_id NOT IN (1, 2, 3)
+WHERE user_id NOT IN (1, 2, 3);
 ```
 
 #### Example 3
@@ -133,7 +133,7 @@ $repository->notEquals('email', 'joedoe@gmail.com')
 SQL's Representation:
 
 ```sql
-WHERE email <> 'joedoe@gmail.com' AND email <> 'test@test.com'
+WHERE email <> 'joedoe@gmail.com' AND email <> 'test@test.com';
 ```
 
 #### Example 4
