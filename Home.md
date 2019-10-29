@@ -9,7 +9,7 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
    * [Update](update)
    * [Delete](delete)
 6. Queries
-   * [Select](select)
+   * [Select Columns](select-columns)
    * Joins
       * [Inner Join](inner-join)
       * [Left Join](left-join)
