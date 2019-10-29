@@ -10,6 +10,10 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
    * [Delete](delete)
 6. Queries
    * [Select](select)
+   * Joins
+      * [Inner Join](inner-join)
+      * [Left Join](left-join)
+      * [Right Join](right-join)
    * Operators
       * [Is Equal To Or Not](is-equal-to-or-not)
       * [Is Between To Or Not](is-between-to-or-not)
