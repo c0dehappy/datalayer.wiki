@@ -1,6 +1,6 @@
 #### Operators
 
-* [Is Between](#is-betweem)
+* [Is Between](#is-between)
 * [Is Not Between](#is-not-between)
 
 ## Is Between
