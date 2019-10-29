@@ -79,7 +79,7 @@ WHERE email IN ('joedoe@gmail.com', 'test@test.com') OR age = 18;
 
 ## Is Not Equal To
 
-A operator that represents difference.
+A operator that represents the difference.
 
 #### Sintax
 
