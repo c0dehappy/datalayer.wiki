@@ -103,5 +103,5 @@ SQL's Representation:
 
 ```sql
 ORDER BY
-  name, id DESC, date
+  name, id DESC, locked_at
 ```
