@@ -7,6 +7,7 @@ This method defines the columns to display.
 ```php
 public function select(string $column1, string $column2, ...): ShowInterface;
 public function select([string $column1, string $column2, ...]): ShowInterface;
+public function select(string $sql): ShowInterface;
 ```
 
 #### Example 1
@@ -70,7 +71,7 @@ SELECT orders.id, customers.name, orders.date
 PHP's way:
 
 ```php
-$repository->select(['orders.customer_id', 'SUM(orders.total) AS total_order']);
+$repository->select('orders.customer_id, SUM(orders.total) AS total_order');
 ```
 
 SQL's Representation:
