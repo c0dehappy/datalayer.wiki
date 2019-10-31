@@ -8,6 +8,12 @@ This method defines an existent relationship to another table in your query.
 public function innerJoin(string $table, string|array|Closure $relations): JoinInterface;
 public function innerJoin(string $table, string $column1, string $column2): JoinInterface;
 ```
+#### Alias
+
+```php
+public function join(string $table, string|array|Closure $relations): JoinInterface;
+public function join(string $table, string $column1, string $column2): JoinInterface;
+```
 
 #### Example 1
 
