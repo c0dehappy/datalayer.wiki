@@ -23,3 +23,54 @@ SQL's Representation:
 INNER JOIN
   users ON users.id = orders.user_id
 ```
+
+#### Example 2
+
+PHP's way:
+
+```php
+$repository->innerJoin('products', [
+    'brands.id' => 'products.brand_id',
+    'categories.id' => 'products.category_id',
+]);
+```
+
+SQL's Representation:
+
+```sql
+INNER JOIN
+  products ON brands.id = products.brand_id AND
+  categories.id = products.category_id
+```
+
+#### Example 3
+
+PHP's way:
+
+```php
+$repository->innerJoin('orders', function ($repository) {
+    $repository->on('orders.id', '=', 'order_items.order_id');
+});
+```
+
+SQL's Representation:
+
+```sql
+INNER JOIN
+  orders ON orders.id = order_items.order_id
+```
+
+#### Example 4
+
+PHP's way:
+
+```php
+$repository->innerJoin('providers', 'providers.id', 'services.provider_id');
+```
+
+SQL's Representation:
+
+```sql
+INNER JOIN
+  providers ON providers.id = services.provider_id
+```
