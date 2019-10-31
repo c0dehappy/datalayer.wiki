@@ -96,7 +96,7 @@ ORDER BY
 PHP's way:
 
 ```php
-$repository->orderBy('name, id DESC, date');
+$repository->orderBy('name, id DESC, locked_at');
 ```
 
 SQL's Representation:
