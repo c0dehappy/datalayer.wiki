@@ -2,7 +2,7 @@
 
 This method defines an existent relationship to another table in your query.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function innerJoin(string $table, string|array|Closure $relations): JoinInterface;
