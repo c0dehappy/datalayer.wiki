@@ -2,7 +2,7 @@
 
 This method sorts the result.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function orderBy(string $column, string $orientation): SortInterface;
