@@ -1,0 +1,25 @@
+## Update
+
+This method updates data from registry.
+
+#### Syntax
+
+```php
+public function update(array $data, int $id): Model|bool;
+```
+
+#### Example
+
+```php
+$instance = $repository->update([
+    'email' => 'joe.doe@gmail.com',
+], 1);
+
+if ($instance === false) {
+    echo 'User #1 not found'; 
+} else {
+    echo 'Data updated with email ' . $instance->email;
+}
+```
+
+
