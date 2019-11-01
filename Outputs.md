@@ -29,7 +29,9 @@ if ($user === null) {
 }
 ```
 
-## Fetch All
+## Fetch
+
+Get all rows from query.
 
 #### Syntax
 
@@ -54,6 +56,8 @@ if ($users->isEmpty() === true) {
 
 ## Fetch All
 
+Get all rows without conditions.
+
 #### Syntax
 
 ```php
@@ -76,6 +80,8 @@ if ($statuses->isEmpty() === true) {
 
 ## Fetch First
 
+Get the first row from query.
+
 #### Syntax
 
 ```php
@@ -97,6 +103,8 @@ if ($user === null) {
 
 ## Paginate
 
+Paginate the results.
+
 #### Syntax
 
 ```php
@@ -115,6 +123,8 @@ foreach ($users as $user) {
 ```
 
 ## Distinct
+
+Get distinct results from query.
 
 #### Syntax
 
