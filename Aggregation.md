@@ -5,8 +5,7 @@
 * [Maximun](#Maximun)
 * [Minimun](#Minimun)
 * [Average](#Average)
-* [Distinct](#distinct)
- 
+
 ## Count
 
 Count the number of rows.
