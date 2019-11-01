@@ -25,6 +25,7 @@ LIMIT 10;
 
 ```php
 $rows = $repository
+    ->newQuery()
     ->select([
         'customers.id', 
         'customers.name', 
