@@ -2,7 +2,7 @@
 
 If you want to write the SQL clausule. Free to make conditions.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function where(string $sql): ConditionInterface;
