@@ -1,3 +1,3 @@
-* [Insert](insert)
-* [Update](update)
-* [Delete](delete)
+* [Insert](insert) - Creates a new entry
+* [Update](update) - Updates data
+* [Delete](delete) - Deletes rows
