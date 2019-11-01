@@ -108,7 +108,7 @@ Paginate the results.
 #### Syntax
 
 ```php
-public function paginate(): LengthAwarePaginator
+public function paginate(int $perPage = 50): LengthAwarePaginator
 ```
 
 #### Example
