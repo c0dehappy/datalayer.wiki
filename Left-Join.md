@@ -2,7 +2,7 @@
 
 This method defines a conditional relationship to another table in your query.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function leftJoin(string $table, string|array|Closure $relations): JoinInterface;
