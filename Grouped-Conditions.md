@@ -1,5 +1,3 @@
-## Grouped Conditions
-
 #### Syntax
 
 ```php
