@@ -1,4 +1,4 @@
-#### Outputs
+#### Methods
 
 * [Fetch By ID](#Fetch-By-ID)
 * [Fetch](#Fetch)
