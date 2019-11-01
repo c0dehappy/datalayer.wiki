@@ -1,5 +1,5 @@
 * [Manual](#Manual)
-* [Artisan Command](#Artisan-Command)
+* [Artisan Commands](#Artisan-Commands)
 
 #### Manual
 
@@ -47,4 +47,18 @@ class CacheUserRepository extends CacheRepository
           return 60; // in seconds
      }
 }
+```
+
+#### Artisan Commands
+
+#### Generate the repository class
+
+```sh
+php artisan make:repository UserRepository
+```
+
+#### Generate the cache class
+
+```sh
+php artisan make:repository-cache CacheUserRepository
 ```
