@@ -1,16 +1,16 @@
 #### Operations
 
-* [Update](#Update)
-* [Delete](#Delete)
+* [Update All](#Update-All)
+* [Delete All](#Delete-All)
 
 It's possible to make a query and execute the commands above.
 
-## Update
+## Update All
 
 #### Syntax
 
 ```sql
-public function update(array $data): int
+public function updateAll(array $data): int
 ```
 
 This method returns the number of rows affected.
@@ -22,7 +22,7 @@ PHP's way:
 ```php
 $repository
     ->isBetween('price', 0.99, 1.99)
-    ->update([
+    ->updateAll([
         'category_id' => 22,  
     ]);
 ```
@@ -33,12 +33,12 @@ SQL's representation:
 UPDATE products SET category_id = 22 WHERE price BETWEEN 0.99 AND 1.99;
 ```
 
-## Delete
+## Delete All
 
 #### Syntax
 
 ```sql
-public function delete(): int
+public function deleteAll(): int
 ```
 
 This method returns the number of rows affected.
@@ -48,7 +48,7 @@ This method returns the number of rows affected.
 ```php
 $repository
     ->equals('active', 0)
-    ->delete();
+    ->deleteAll();
 ```
 
 SQL's representation:
