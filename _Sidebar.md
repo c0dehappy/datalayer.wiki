@@ -1,3 +1,5 @@
+[Home](home)
+
 1. [Installation](installation)
 2. [Configuration](configuration)
 3. [Creating Repositories](creating-repositories)
