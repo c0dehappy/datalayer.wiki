@@ -18,7 +18,7 @@ $instance = $repository->update([
 if ($instance === false) {
     echo 'User #1 not found'; 
 } else {
-    echo 'Data updated with email ' . $instance->email;
+    echo 'Data updated with new email ' . $instance->email;
 }
 ```
 
