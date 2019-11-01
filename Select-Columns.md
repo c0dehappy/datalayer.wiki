@@ -2,7 +2,7 @@
 
 This method defines the columns to display.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function select(string $column1, string $column2, ...): ShowInterface;
