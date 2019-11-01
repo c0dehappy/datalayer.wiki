@@ -1,4 +1,4 @@
-Both `CodeHappy\DataLayer\Repository` and `CodeHappy\DataLayer\CacheRepository` have the same methods. The `CacheRepository` applies the Decorator Pattern over `Repository` class.
+Both of `CodeHappy\DataLayer\Repository` and `CodeHappy\DataLayer\CacheRepository` have the same methods. The `CacheRepository` applies the Decorator Pattern over `Repository` class.
 
 #### Example
 
