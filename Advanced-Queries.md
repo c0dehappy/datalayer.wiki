@@ -1,6 +1,6 @@
 #### Example 1
 
-Get first 10 totals of orders by customer and month with more than 1 order:
+Get first 10 totals of orders by customer and month with more than 1 order and sort by the greater:
 
 **SQL:**
 
