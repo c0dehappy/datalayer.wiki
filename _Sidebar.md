@@ -13,3 +13,4 @@
    * [Offset](offset)
    * [Responses](responses)
 7. [Advanced Queries](advanced-queries)
+8. [Api Requests](api-requests)
