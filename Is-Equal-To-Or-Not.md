@@ -84,7 +84,7 @@ A operator that represents the difference.
 #### Sintax
 
 ```php
-public function notEquals(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function not(string $column, string|array|int|bool|float $value): ConditionInterface;
 ```
 
 #### Alias
@@ -98,7 +98,7 @@ public function isNotEqualTo(string $column, string|array|int|bool|float $value)
 PHP's way:
 
 ```php
-$repository->notEquals('category_id', 456);
+$repository->not('category_id', 456);
 ```
 
 SQL's Representation:
@@ -126,14 +126,14 @@ WHERE user_id NOT IN (1, 2, 3);
 PHP's way:
 
 ```php
-$repository->notEquals('email', 'joedoe@gmail.com')
-    ->notEquals('email', 'test@test.com');
+$repository->not('email', 'joedoe@gmail.com')
+    ->orNot('email', 'test@test.com');
 ```
 
 SQL's Representation:
 
 ```sql
-WHERE email <> 'joedoe@gmail.com' AND email <> 'test@test.com';
+WHERE email <> 'joedoe@gmail.com' OR email <> 'test@test.com';
 ```
 
 #### Example 4
