@@ -22,6 +22,8 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
       * [Is Greater Than Equal To](is-greater-than-equal-to)
       * [Is Less Than Equal To](is-less-than-equal-to)
       * [Is Null Or Not](is-null-or-not)
+      * [Eager Loading](eager-loading)
+      * [Soft Delete](soft-delete)
       * [Grouped Conditions](grouped-conditions)
    * Summarized
       * [Group By](group-by)
