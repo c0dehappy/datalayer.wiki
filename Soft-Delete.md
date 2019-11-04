@@ -50,13 +50,15 @@ Restore the trashed records.
 #### Sintax
 
 ```php
-public function restore(): SoftDeleteInterface
+public function restore(): int
 ```
 
 #### Example
 
 ```php
-$repository
+$restored = $repository
     ->onlyTrashed()
     ->restore();
+
+echo $restored . ' records restored';
 ```
