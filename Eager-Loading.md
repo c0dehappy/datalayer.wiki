@@ -5,8 +5,8 @@ The same as found in the [Laravel Documentations](https://laravel.com/docs/maste
 #### Syntax
 
 ```php
-public function with(string $relation1, string $relation2, ...): SortInterface;
-public function with(array $relations): SortInterface;
+public function with(string $relation1, string $relation2, ...): EagerLoadingInterface;
+public function with(array|string $relations): EagerLoadingInterface;
 ```
 
 #### Example 1
@@ -35,4 +35,12 @@ Nested relationships:
 
 ```php
 $repository->with('author.contacts');
+```
+
+#### Example 4
+
+String with comma:
+
+```php
+$repository->with('users,companies,customers');
 ```
