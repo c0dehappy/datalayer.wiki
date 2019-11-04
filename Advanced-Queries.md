@@ -47,7 +47,7 @@ $rows = $repository
 
 #### Example 2
 
-Get all customers that doesn't make a single order:
+Get all customers that doesn't request a single order:
 
 **SQL:**
 
