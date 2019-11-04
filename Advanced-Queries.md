@@ -44,3 +44,40 @@ $rows = $repository
     ->limit(10)
     ->fetch();    
 ```
+
+#### Example 2
+
+Get all customers that doesn't make a single order:
+
+**SQL:**
+
+```sql
+SELECT
+  customers.id, customers.name, customers.email
+FROM
+  customers
+LEFT JOIN 
+  orders ON orders.customer_id = customers.id
+WHERE
+  orders.id IS NULL
+ORDER BY
+  customers.name;
+```
+
+**PHP:**
+
+```php
+$rows = $repository
+    ->newQuery()
+    ->select([
+        'customers.id', 
+        'customers.name',
+        'customers.email',
+    ])
+    ->leftJoin('orders', [
+        'orders.customer_id' => 'customers.id',
+    ])
+    ->isNull('orders.id')
+    ->orderBy('name')
+    ->fetch();    
+```
