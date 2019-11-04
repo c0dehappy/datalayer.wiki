@@ -27,6 +27,10 @@ $repository->with('users', 'stores');
 // or
 
 $repository->with(['products', 'categories', 'brands']);
+
+// or
+
+$repository->with('users,companies,customers');
 ```
 
 #### Example 3
@@ -35,12 +39,4 @@ Nested relationships:
 
 ```php
 $repository->with('author.contacts');
-```
-
-#### Example 4
-
-String with comma:
-
-```php
-$repository->with('users,companies,customers');
 ```
