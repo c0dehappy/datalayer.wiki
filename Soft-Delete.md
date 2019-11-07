@@ -31,7 +31,7 @@ Retrieve only the records from trash.
 #### Sintax
 
 ```php
-public function onlyTrashed(): 
+public function onlyTrashed(): SoftDeleteInterface;
 ```
 
 #### Example
