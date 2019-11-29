@@ -10,10 +10,10 @@ The same found in the [Laravel Documentation](https://laravel.com/docs/master/el
 
 Retrieve all records, including records from the trash.
 
-#### Sintax
+#### Syntax
 
 ```php
-public function withTrashed(): SoftDeleteInterface;
+public function withTrashed(): self;
 ```
 
 #### Example
@@ -28,10 +28,10 @@ $allRecords = $repository
 
 Retrieve only the records from trash.
 
-#### Sintax
+#### Syntax
 
 ```php
-public function onlyTrashed(): SoftDeleteInterface;
+public function onlyTrashed(): self;
 ```
 
 #### Example
@@ -47,10 +47,10 @@ $allRecords = $repository
 
 Restore the trashed records.
 
-#### Sintax
+#### Syntax
 
 ```php
-public function restore(): int
+public function restore(): self
 ```
 
 #### Example
