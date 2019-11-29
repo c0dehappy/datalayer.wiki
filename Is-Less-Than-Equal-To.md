@@ -10,13 +10,13 @@ A operator that represents the field's value is less than another value.
 #### Syntax
 
 ```php
-public function isLessThan(string $column, string|int|float $value): ConditionInterface;
+public function isLessThan(string $column, string|int|float $value): self;
 ```
 
 #### Alias
 
 ```php
-public function lt(string $column, string|int|float $value): ConditionInterface;
+public function lt(string $column, string|int|float $value): self;
 ```
 
 #### Example 1
@@ -84,13 +84,13 @@ A operator that represents the field's value is less than equal to another value
 #### Syntax
 
 ```php
-public function isLessThanEqualTo(string $column, string|int|float $value): ConditionInterface;
+public function isLessThanEqualTo(string $column, string|int|float $value): self;
 ```
 
 #### Alias
 
 ```php
-public function lte(string $column, string|int|float $value): ConditionInterface;
+public function lte(string $column, string|int|float $value): self;
 ```
 
 #### Example 1
