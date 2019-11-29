@@ -37,5 +37,6 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
       * [Caching](caching)
 7. [Advanced Queries](advanced-queries)
 
+I hope you enjoy it.
 
 
