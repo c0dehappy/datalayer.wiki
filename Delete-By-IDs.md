@@ -1,5 +1,3 @@
-## Delete
-
 This method deletes registry(ies).
 
 #### Syntax
@@ -43,5 +41,7 @@ if ($deletedRows === 0) {
     echo $deletedRows . ' row(s) deleted';
 }
 ```
+---
+[🡄 Update a Row](update-a-row) | [Select 🡆](select)
 
 
