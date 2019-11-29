@@ -39,3 +39,6 @@ HAVING
   SUM(quantity) > 1000
 ```
 
+---
+[🡄 Group By](group-by) | [Sorting 🡆](order-by)
+
