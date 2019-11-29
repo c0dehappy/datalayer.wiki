@@ -81,3 +81,6 @@ $rows = $repository
     ->orderBy('name')
     ->fetch();    
 ```
+
+---
+[🡄 Caching](caching)
