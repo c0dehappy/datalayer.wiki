@@ -141,3 +141,5 @@ WHERE CAST(created_at AS DATE) NOT BETWEEN '2010-01-01' AND '2010-12-31'
 OR price NOT BETWEEN 18.20 AND 23.45;
 ```
 
+---
+[🡄 Is Equal To Or Not](is-equal-to-or-not) | [Like Or Not 🡆](like-or-not)
