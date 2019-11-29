@@ -2,12 +2,12 @@
 
 This method agroups rows to summarize.
 
-#### Sintax
+#### Syntax
 
 ```php
-public function groupBy(string $column1, string $column2, ...): SummaryInterface;
-public function groupBy(array $columns): SummaryInterface;
-public function groupBy(string $sql): SummaryInterface;
+public function groupBy(string $column1, string $column2, ...): self;
+public function groupBy(array $columns): self;
+public function groupBy(string $sql): self;
 ```
 
 #### Example 1
@@ -57,3 +57,6 @@ SQL's Representation:
 GROUP BY
   customer_id, CAST(created_at AS DATE)
 ```
+
+---
+[🡄 Grouped Conditions](grouped-conditions) | [Having 🡆](having)
