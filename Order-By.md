@@ -1,5 +1,3 @@
-## Sorting
-
 This method sorts the result.
 
 #### Syntax
@@ -105,3 +103,6 @@ SQL's Representation:
 ORDER BY
   name, id DESC, locked_at
 ```
+
+---
+[🡄 Having](having) | [Sorting 🡆](order-by)
