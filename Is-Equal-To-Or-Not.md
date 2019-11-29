@@ -91,6 +91,7 @@ public function not(string $column, string|array|int|bool|float $value): Conditi
 
 ```php
 public function isNotEqualTo(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function isDifferent(string $column, string|array|int|bool|float $value): self;
 ```
 
 #### Example 1
@@ -151,3 +152,16 @@ SQL's Representation:
 WHERE email NOT IN ('joedoe@gmail.com', 'test@test.com') OR age <> 18;
 ```
 
+#### Example 5
+
+PHP's way:
+
+```php
+$repository->isDifferent('id', 12);
+```
+
+SQL's Representation:
+
+```sql
+WHERE id <> 12;
+```
