@@ -5,9 +5,9 @@ This method defines the columns to display.
 #### Syntax
 
 ```php
-public function select(string $column1, string $column2, ...): ShowInterface;
-public function select([string $column1, string $column2, ...]): ShowInterface;
-public function select(string $sql): ShowInterface;
+public function select(string $column1, string $column2, ...): mixed;
+public function select([string $column1, string $column2, ...]): mixed;
+public function select(string $sql): mixed;
 ```
 
 #### Example 1
