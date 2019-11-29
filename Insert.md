@@ -1,5 +1,3 @@
-## Create
-
 This method creates a new entry.
 
 #### Syntax
