@@ -1,4 +1,4 @@
 to-do
 
 ---
-[🡄 Creating Repositories](creating-repositories) | [Insert 🡆](insert)
+[🡄 Creating Repositories](creating-repositories) | [Insert a Row 🡆](insert-a-row)
