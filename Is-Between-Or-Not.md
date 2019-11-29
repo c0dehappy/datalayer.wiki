@@ -7,7 +7,7 @@
 
 A operator that represents a range of results.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function isBetween(string $column, string|int|float $value1, string|int|float $value2): self;
@@ -68,18 +68,18 @@ WHERE age BETWEEN 18 AND 21 OR height BETWEEM 5.0 AND 5.11;
 
 A operator that excludes a range of results.
 
-#### Sintax
+#### Syntax
 
 ```php
-public function isNotBetween(string $column, string|int|float $value1, string|int|float $value2): ConditionInterface;
-public function isNotBetween(string $column, array $values): ConditionInterface;
+public function isNotBetween(string $column, string|int|float $value1, string|int|float $value2): self;
+public function isNotBetween(string $column, array $values): self;
 ```
 
 #### Alias
 
 ```php
-public function notBetween(string $column, string|int|float $value1, string|int|float $value2): ConditionInterface;
-public function notBetween(string $column, array $values): ConditionInterface;
+public function notBetween(string $column, string|int|float $value1, string|int|float $value2): self;
+public function notBetween(string $column, array $values): self;
 ```
 
 #### Example 1
