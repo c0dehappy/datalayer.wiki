@@ -84,13 +84,13 @@ A operator that represents the difference.
 #### Sintax
 
 ```php
-public function not(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function not(string $column, string|array|int|bool|float $value): self;
 ```
 
 #### Alias
 
 ```php
-public function isNotEqualTo(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function isNotEqualTo(string $column, string|array|int|bool|float $value): self;
 public function isDifferent(string $column, string|array|int|bool|float $value): self;
 ```
 
