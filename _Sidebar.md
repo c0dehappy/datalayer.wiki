@@ -18,4 +18,3 @@
    * [Responses](responses)
    * [Operations with Queries](operations-with-queries)
 7. [Advanced Queries](advanced-queries)
-8. [Api Requests](api-requests)
