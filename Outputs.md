@@ -143,3 +143,6 @@ foreach ($statuses as $status) {
     echo '[' . $status->name . ']' . PHP_EOL;
 }
 ```
+
+---
+[🡄 Soft Deletes](soft-deletes) | [Aggregation 🡆](aggregation)
