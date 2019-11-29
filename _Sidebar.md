@@ -14,7 +14,7 @@
    * [Limit](limit)
    * [Offset](offset)
    * [Eager Loading](eager-loading)
-   * [Soft Delete](soft-delete)
+   * [Soft Deletes](soft-deletes)
    * [Responses](responses)
    * [Operations with Queries](operations-with-queries)
 7. [Advanced Queries](advanced-queries)
