@@ -24,7 +24,7 @@ $allRecords = $repository
     ->fetch();
 ```
 
-## Onyly Trashed
+## Only Trashed
 
 Retrieve only the records from trash.
 
