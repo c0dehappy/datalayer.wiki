@@ -7,7 +7,7 @@
 
 A operator that represents the field's value is greater than another value.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function isGreaterThan(string $column, string|int|float $value): ConditionInterface;
@@ -81,7 +81,7 @@ WHERE price > 0.01 OR id > 999;
 
 A operator that represents the field's value is greater than equal to another value.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function isGreaterThanEqualTo(string $column, string|int|float $value): ConditionInterface;
@@ -151,3 +151,5 @@ SQL's Representation:
 WHERE score >= 1000 OR age >= 18;
 ```
 
+---
+[🡄 Like Or Not](like-or-not) | [Is Less Than Equal To 🡆](is-less-than-equal-to)
