@@ -21,3 +21,6 @@ SQL's Representation:
 ```sql
 WHERE user IS NULL OR name LIKE 'Mary%';
 ```
+
+---
+[🡄 Right Join](right-join) | [Is Equal To Or Not 🡆](is-equal-to-or-not)
