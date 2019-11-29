@@ -18,4 +18,4 @@ echo 'User #' . $user->id . ' created';
 ```
 
 ---
-[🡄 Insert a Row](insert-a-row) | [Update a Row 🡆](update-a-row)
+[🡄 Basic Usage](basic-usage) | [Update a Row 🡆](update-a-row)
