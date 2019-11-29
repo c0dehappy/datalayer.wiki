@@ -1,5 +1,3 @@
-## Left Join
-
 This method defines a conditional relationship to another table in your query.
 
 #### Syntax
