@@ -1,5 +1,3 @@
-## Group By
-
 This method agroups rows to summarize.
 
 #### Syntax
