@@ -8,8 +8,11 @@ To install this package you will need:
 
 You must run `composer require` to include the latest version of the package in your project.
 
-```terminal
+```ssh
 composer require c0dehappy/datalayer
 ```
+
+---
+[Configuration 🡆](configuration)
 
 
