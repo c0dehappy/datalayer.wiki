@@ -74,3 +74,6 @@ SQL's Representation:
 LEFT JOIN
   providers ON providers.id = services.provider_id
 ```
+
+---
+[🡄 Inner Join](inner-join) | [Right Join 🡆](right-join)
