@@ -16,3 +16,6 @@ $instance = $repository->create([
 
 echo 'User #' . $user->id . ' created';
 ```
+
+---
+[🡄 Insert a Row](insert-a-row) | [Update a Row 🡆](update-a-row)
