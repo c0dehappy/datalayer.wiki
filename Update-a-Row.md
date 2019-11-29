@@ -1,4 +1,4 @@
-This method updates data from registry.
+This method updates data from registry by ID.
 
 #### Syntax
 
