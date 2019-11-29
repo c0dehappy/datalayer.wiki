@@ -1,5 +1,3 @@
-## Offset
-
 This method starts at index defined of query's result.
 
 #### Syntax
@@ -21,3 +19,6 @@ SQL's Representation:
 ```sql
 OFFSET 50
 ```
+
+---
+[🡄 Limit](limit) | [Eager Loading 🡆](eager-loading)
