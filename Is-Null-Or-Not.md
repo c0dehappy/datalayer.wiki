@@ -3,11 +3,11 @@
 * [Is Null](#is-null)
 * [Is Not Null](#is-not-null)
 
-## Is Equal To
+## Is Null
 
 A operator that represents the field's value is null.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function isNull(string $column): ConditionInterface;
@@ -81,7 +81,7 @@ WHERE created_at IS NULL OR user_id IS NULL;
 
 A operator that represents field's value is not null.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function isNotNull(string $column): ConditionInterface;
@@ -151,3 +151,5 @@ SQL's Representation:
 WHERE address IS NOT NULL OR city IS NOT NULL;
 ```
 
+---
+[🡄 Is Less Than Equal To](is-less-than-equal-to) | [Grouped Conditions 🡆](grouped-conditions)
