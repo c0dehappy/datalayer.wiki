@@ -5,9 +5,9 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
 3. [Creating Repositories](creating-repositories)
 4. [Basic Usage](basic-usage)
 5. Basic operations
-   * [Insert](insert)
-   * [Update](update)
-   * [Delete](delete)
+   * [Insert a Row](insert-a-row)
+   * [Update a Row](update-a-row)
+   * [Delete By IDs](delete-by-ids)
 6. Queries
    * [Select Columns](select-columns)
    * Joins
