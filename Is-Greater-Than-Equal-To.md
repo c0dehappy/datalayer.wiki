@@ -10,13 +10,13 @@ A operator that represents the field's value is greater than another value.
 #### Syntax
 
 ```php
-public function isGreaterThan(string $column, string|int|float $value): ConditionInterface;
+public function isGreaterThan(string $column, string|int|float $value): self;
 ```
 
 #### Alias
 
 ```php
-public function gt(string $column, string|int|float $value): ConditionInterface;
+public function gt(string $column, string|int|float $value): self;
 ```
 
 #### Example 1
@@ -84,13 +84,13 @@ A operator that represents the field's value is greater than equal to another va
 #### Syntax
 
 ```php
-public function isGreaterThanEqualTo(string $column, string|int|float $value): ConditionInterface;
+public function isGreaterThanEqualTo(string $column, string|int|float $value): self;
 ```
 
 #### Alias
 
 ```php
-public function gte(string $column, string|int|float $value): ConditionInterface;
+public function gte(string $column, string|int|float $value): self;
 ```
 
 #### Example 1
