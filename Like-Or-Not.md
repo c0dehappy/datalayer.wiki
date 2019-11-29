@@ -135,3 +135,6 @@ SQL's Representation:
 WHERE name NOT LIKE '%oe%';
 ```
 
+---
+[🡄 Is Between Or Not](is-between-or-not) | [Is Greater Than Equal To 🡆](is-greater-than-equal-to)
+
