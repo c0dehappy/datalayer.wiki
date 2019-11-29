@@ -1,3 +1,3 @@
-* [Insert](insert) - Creates a new entry
-* [Update](update) - Updates data
-* [Delete](delete) - Deletes rows
+* [Insert a Row](insert-a-row) - Creates a new entry
+* [Update a Row](update-a-row) - Updates data
+* [Delete By IDs](delete-by-ids) - Deletes rows by IDs
