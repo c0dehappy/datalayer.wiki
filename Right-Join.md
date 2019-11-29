@@ -5,8 +5,8 @@ This method defines a relationship to another table in your query.
 #### Syntax
 
 ```php
-public function rightJoin(string $table, string|array|Closure $relations): JoinInterface;
-public function rightJoin(string $table, string $column1, string $column2): JoinInterface;
+public function rightJoin(string $table, string|array|Closure $relations): self;
+public function rightJoin(string $table, string $column1, string $column2): self;
 ```
 
 #### Example 1
