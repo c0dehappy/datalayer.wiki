@@ -105,4 +105,4 @@ ORDER BY
 ```
 
 ---
-[🡄 Having](having) | [Sorting 🡆](order-by)
+[🡄 Having](having) | [Limit 🡆](limit)
