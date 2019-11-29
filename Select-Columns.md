@@ -79,4 +79,4 @@ SELECT orders.customer_id, SUM(orders.total) AS total_order
 ```
 
 ---
-[🡄 Delete](delete) | [Inner Join 🡆](inner-join)
+[🡄 Delete By IDs](delete-by-ids) | [Inner Join 🡆](inner-join)
