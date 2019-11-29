@@ -5,14 +5,14 @@ This method defines an existent relationship to another table in your query.
 #### Syntax
 
 ```php
-public function innerJoin(string $table, string|array|Closure $relations): JoinInterface;
-public function innerJoin(string $table, string $column1, string $column2): JoinInterface;
+public function innerJoin(string $table, string|array|Closure $relations): self;
+public function innerJoin(string $table, string $column1, string $column2): self;
 ```
 #### Alias
 
 ```php
-public function join(string $table, string|array|Closure $relations): JoinInterface;
-public function join(string $table, string $column1, string $column2): JoinInterface;
+public function join(string $table, string|array|Closure $relations): self;
+public function join(string $table, string $column1, string $column2): self;
 ```
 
 #### Example 1
