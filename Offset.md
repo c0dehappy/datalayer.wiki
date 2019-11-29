@@ -3,7 +3,7 @@ This method starts at index defined of query's result.
 #### Syntax
 
 ```php
-public function offset(int $startsAt): ShowInterface;
+public function offset(int $startsAt): self;
 ```
 
 #### Example 
