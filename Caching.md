@@ -16,3 +16,5 @@ foreach ($users as $user) {
     echo $user->name . ' <' . $user->email . '>' . PHP_EOL;
 }
 ```
+---
+[🡄 Aggregation](aggregation) | [Advanced Queries 🡆](advanced-queries)
