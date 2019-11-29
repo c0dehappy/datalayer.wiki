@@ -10,13 +10,13 @@ A operator that represents the field's value is null.
 #### Syntax
 
 ```php
-public function isNull(string $column): ConditionInterface;
+public function isNull(string $column): self;
 ```
 
 #### Alias
 
 ```php
-public function null(string $column): ConditionInterface;
+public function null(string $column): self;
 ```
 
 #### Example 1
@@ -84,13 +84,13 @@ A operator that represents field's value is not null.
 #### Syntax
 
 ```php
-public function isNotNull(string $column): ConditionInterface;
+public function isNotNull(string $column): self;
 ```
 
 #### Alias
 
 ```php
-public function notNull(string $column): ConditionInterface;
+public function notNull(string $column): self;
 ```
 
 #### Example 1
