@@ -1,4 +1,4 @@
 Not implemented yet.
 
 ---
-[🡄 Installation](installation) | [Create Repositories 🡆](create-repositories)
+[🡄 Installation](installation) | [Creating Repositories 🡆](creating-repositories)
