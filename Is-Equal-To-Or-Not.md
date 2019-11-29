@@ -7,7 +7,7 @@
 
 A operator that represents equality.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function equals(string $column, string|array|int|bool|float $value): self;
@@ -81,7 +81,7 @@ WHERE email IN ('joedoe@gmail.com', 'test@test.com') OR age = 18;
 
 A operator that represents the difference.
 
-#### Sintax
+#### Syntax
 
 ```php
 public function not(string $column, string|array|int|bool|float $value): self;
@@ -165,3 +165,6 @@ SQL's Representation:
 ```sql
 WHERE id <> 12;
 ```
+
+---
+[🡄 Where](where) | [Is Between Or Not 🡆](is-between-or-not)
