@@ -3,10 +3,10 @@ This method sorts the result.
 #### Syntax
 
 ```php
-public function orderBy(string $column, string $orientation): SortInterface;
-public function orderBy(string $column1, string $column2, ...): SortInterface;
-public function orderBy(array $columns): SortInterface;
-public function orderBy(string $sql): SortInterface;
+public function orderBy(string $column, string $orientation): self;
+public function orderBy(string $column1, string $column2, ...): self;
+public function orderBy(array $columns): self;
+public function orderBy(string $sql): self;
 ```
 
 #### Example 1
