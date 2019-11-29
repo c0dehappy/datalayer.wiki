@@ -4,7 +4,7 @@ The same found in the [Laravel Documentation](https://laravel.com/docs/master/el
 
 * [With Trashed](#with-trashed)
 * [Only Trashed](#only-trashed)
-* [Restore](#restore)
+* [Restore From Trash](#restore-from-trash)
 
 ## With Trashed
 
@@ -43,14 +43,14 @@ $allRecords = $repository
     ->fetch();
 ```
 
-## Restore
+## Restore From Trash
 
 Restore the trashed records.
 
 #### Syntax
 
 ```php
-public function restore(): self
+public function restoreFromTrash(): self
 ```
 
 #### Example
@@ -58,7 +58,7 @@ public function restore(): self
 ```php
 $restored = $repository
     ->onlyTrashed()
-    ->restore();
+    ->restoreFromTrash();
 
 echo $restored . ' records restored';
 ```
