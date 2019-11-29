@@ -100,3 +100,6 @@ $average = $repository
      ->avg('age');
 echo 'Average: ' . $average;
 ```
+
+---
+[🡄 Outputs](outputs) | [Caching 🡆](caching)
