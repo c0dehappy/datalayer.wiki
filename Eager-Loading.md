@@ -5,8 +5,8 @@ The same as found in the [Laravel Documentations](https://laravel.com/docs/maste
 #### Syntax
 
 ```php
-public function with(string $relation1, string $relation2, ...): EagerLoadingInterface;
-public function with(array|string $relations): EagerLoadingInterface;
+public function with(string $relation1, string $relation2, ...): self;
+public function with(array|string $relations): self;
 ```
 
 #### Example 1
@@ -40,3 +40,6 @@ Nested relationships:
 ```php
 $repository->with('author.contacts');
 ```
+
+---
+[🡄 Offset](offset) | [Soft Deletes 🡆](soft-deletes)
