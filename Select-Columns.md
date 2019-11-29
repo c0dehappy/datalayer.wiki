@@ -1,5 +1,3 @@
-## Select
-
 This method defines the columns to display.
 
 #### Syntax
