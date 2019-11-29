@@ -1,5 +1,3 @@
-## Right Join
-
 This method defines a relationship to another table in your query.
 
 #### Syntax
