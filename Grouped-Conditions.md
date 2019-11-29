@@ -1,9 +1,9 @@
 #### Syntax
 
 ```php
-function where(Closure $conditions): ConditionInterface;
-function and(Closure $conditions): ConditionInterface;
-function or(Closure $conditions): ConditionInterface;
+function where(Closure $conditions): self;
+function and(Closure $conditions): self;
+function or(Closure $conditions): self;
 ```
 
 #### Example
@@ -31,3 +31,6 @@ SQL's representation:
 WHERE (age >= 18 AND canceled_at IS NULL) OR (size <= 100 AND active = 1) 
   AND (birth_date BETWEEN '1980-01-01' AND '1999-12-31');
 ```
+
+---
+[🡄 Is Null Or Not](is-null-or-not) | [Group By 🡆](group-by)
