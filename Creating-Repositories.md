@@ -51,14 +51,7 @@ class CacheUserRepository extends CacheRepository
 
 #### Artisan Commands
 
-#### Generate the repository class
+Not implemented yet.
 
-```sh
-php artisan make:repository UserRepository
-```
-
-#### Generate the cache class
-
-```sh
-php artisan make:repository-cache CacheUserRepository
-```
+---
+[🡄 Creating Repositories](creating-repositories) | [Basic Usage 🡆](basic-usage)
