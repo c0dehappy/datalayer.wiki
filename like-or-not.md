@@ -7,10 +7,10 @@
 
 A operator that compares strings.
 
-#### Sintax
+#### Syntax
 
 ```php
-public function like(string $column, string $value): ConditionInterface;
+public function like(string $column, string $value): self;
 ```
 
 #### Example 1
@@ -73,10 +73,10 @@ WHERE name LIKE '%oe%';
 
 The opposite of `LIKE`.
 
-#### Sintax
+#### Syntax
 
 ```php
-public function notLike(string $column, string $value): ConditionInterface;
+public function notLike(string $column, string $value): self;
 ```
 
 #### Example 1
