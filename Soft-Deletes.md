@@ -62,3 +62,6 @@ $restored = $repository
 
 echo $restored . ' records restored';
 ```
+
+---
+[🡄 Eager Loading](eager-loading) | [Outputs 🡆](outputs)
