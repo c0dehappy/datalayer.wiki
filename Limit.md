@@ -1,11 +1,9 @@
-## Limit
-
 This method takes only the quantity passed.
 
 #### Syntax
 
 ```php
-public function limit(int $max): ShowInterface;
+public function limit(int $max): self;
 ```
 
 #### Example 
@@ -21,3 +19,6 @@ SQL's Representation:
 ```sql
 LIMIT 100
 ```
+
+---
+[🡄 Sorting](order-by) | [Offset 🡆](offset)
