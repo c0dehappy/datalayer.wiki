@@ -1,5 +1,3 @@
-## Update
-
 This method updates data from registry.
 
 #### Syntax
@@ -21,5 +19,8 @@ if ($instance === false) {
     echo 'Data updated with new email ' . $instance->email;
 }
 ```
+
+---
+[🡄 Insert a Row](insert-a-row) | [Delete By IDs 🡆](delete-by-ids)
 
 
