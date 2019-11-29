@@ -5,7 +5,7 @@ If you want to write the SQL clausule. Free to make conditions.
 #### Syntax
 
 ```php
-public function where(string $sql): ConditionInterface;
+public function where(string $sql): self;
 ```
 
 #### Example
