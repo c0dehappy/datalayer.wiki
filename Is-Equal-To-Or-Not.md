@@ -10,13 +10,13 @@ A operator that represents equality.
 #### Sintax
 
 ```php
-public function equals(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function equals(string $column, string|array|int|bool|float $value): self;
 ```
 
 #### Alias
 
 ```php
-public function isEqualTo(string $column, string|array|int|bool|float $value): ConditionInterface;
+public function isEqualTo(string $column, string|array|int|bool|float $value): self;
 ```
 
 #### Example 1
