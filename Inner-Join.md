@@ -1,5 +1,3 @@
-## Inner Join
-
 This method defines an existent relationship to another table in your query.
 
 #### Syntax
