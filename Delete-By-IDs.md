@@ -42,6 +42,6 @@ if ($deletedRows === 0) {
 }
 ```
 ---
-[🡄 Update a Row](update-a-row) | [Select 🡆](select)
+[🡄 Update a Row](update-a-row) | [Select Columns 🡆](select-columns)
 
 
