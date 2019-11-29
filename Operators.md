@@ -6,3 +6,6 @@
 * [Is Less Than Equal To](is-less-than-equal-to)
 * [Is Null Or Not](is-null-or-not)
 * [Grouped Conditions](grouped-conditions)
+
+---
+[🡄 Right Join](right-join) | [Group By 🡆](group-by)
