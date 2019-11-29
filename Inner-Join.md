@@ -80,3 +80,6 @@ SQL's Representation:
 INNER JOIN
   providers ON providers.id = services.provider_id
 ```
+
+---
+[🡄 Select Columns](select-columns) | [Left Join 🡆](left-join)
