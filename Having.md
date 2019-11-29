@@ -1,12 +1,10 @@
-## Having
-
 This method agroups rows to summarize.
 
 #### Sintax
 
 ```php
-public function having(string $column, string $comparator, string|int|bool|float $value): SummaryInterface;
-public function having(string $sql): SummaryInterface;
+public function having(string $column, string $comparator, string|int|bool|float $value): self;
+public function having(string $sql): self;
 ```
 
 #### Example 1
