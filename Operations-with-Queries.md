@@ -1,4 +1,4 @@
-#### Operations
+#### Methods
 
 * [Update All](#Update-All)
 * [Delete All](#Delete-All)
@@ -56,3 +56,6 @@ SQL's representation:
 ```sql
 DELETE FROM users WHERE active = 0;
 ```
+
+---
+[🡄 Caching](caching) | [Advanced Queries 🡆](advanced-queries)
