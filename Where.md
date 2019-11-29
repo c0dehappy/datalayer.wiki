@@ -1,5 +1,3 @@
-## Where Raw
-
 If you want to write the SQL clausule. Free to make conditions.
 
 #### Syntax
