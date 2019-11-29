@@ -10,15 +10,15 @@ A operator that represents a range of results.
 #### Sintax
 
 ```php
-public function isBetween(string $column, string|int|float $value1, string|int|float $value2): ConditionInterface;
-public function isBetween(string $column, array $values): ConditionInterface;
+public function isBetween(string $column, string|int|float $value1, string|int|float $value2): self;
+public function isBetween(string $column, array $values): self;
 ```
 
 #### Alias
 
 ```php
-public function between(string $column, string|int|float $value1, string|int|float $value2): ConditionInterface;
-public function between(string $column, string $column, array $values): ConditionInterface;
+public function between(string $column, string|int|float $value1, string|int|float $value2): self;
+public function between(string $column, string $column, array $values): self;
 ```
 
 #### Example 1
