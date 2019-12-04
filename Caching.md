@@ -1,21 +1,47 @@
-Both of `CodeHappy\DataLayer\Repository` and `CodeHappy\DataLayer\CacheRepository` have the same methods. The `CacheRepository` applies the Decorator Pattern over `Repository` class.
+#### Usage
 
-#### Example
+Add the trait `CodeHappy\DataLayer\Traits\Debugable` into the repository:
 
 ```php
-$user = $cacheRepository->create([
-    'name' => 'Joe Doe',
-    'email' => 'joe.doe@gmail.com',
-    'active' => 1,
-]);
+<?php
 
-$users = $cacheRepository
-    ->where('active = 1')
-    ->fetch();
-foreach ($users as $user) {
-    echo $user->name . ' <' . $user->email . '>' . PHP_EOL;
+namespace App\Repositories;
+
+use CodeHappy\DataLayer\Repository;
+use CodeHappy\DataLayer\Traits\Debugable;
+
+class UserRepository extends Repository
+{
+    use Debugable;
 }
 ```
 
+#### Method
+
+To debugs your queries.
+
+#### Syntax
+
+```php
+public function toSql(): string;
+```
+
+#### Example 
+
+PHP's way:
+
+```php
+$productRepository->newQuery()
+    ->isEqualTo('category_id', 123)
+    ->orIsEqualTo('brand_id', 456)
+    ->toSql();
+```
+
+Output:
+
+```sql
+"SELECT * FROM products WHERE category_id = '123' OR brand_id = '456';"
+```
+
 ---
-[🡄 Aggregation](aggregation) | [Advanced Queries 🡆](advanced-queries)
+[🡄 Debugable](debugable) | [Soft Deletes 🡆](soft-deletes)
