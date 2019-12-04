@@ -15,3 +15,33 @@ class UserRepository extends Repository
     use Debugable;
 }
 ```
+
+#### Method
+
+To debugs your queries.
+
+#### Syntax
+
+```php
+public function toSql(): string;
+```
+
+#### Example 
+
+PHP's way:
+
+```php
+$productRepository->newQuery()
+    ->isEqualTo('category_id', 123)
+    ->orIsEqualTo('brand_id', 456)
+    ->toSql();
+```
+
+Output:
+
+```sql
+"SELECT * FROM products WHERE category_id = '123' OR brand_id = '456';"
+```
+
+---
+[🡄 Advanced queries](advanced-queries) | [Caching 🡆](caching)
