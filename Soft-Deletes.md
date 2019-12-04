@@ -1,3 +1,19 @@
+#### Usage
+
+```php
+<?php
+
+namespace App\Repositories;
+
+use CodeHappy\DataLayer\Repository;
+use CodeHappy\DataLayer\Traits\SoftDeletes;
+
+class UserRepository extends Repository
+{
+    use SoftDeletes;
+}
+```
+
 #### Methods
 
 The same found in the [Laravel Documentation](https://laravel.com/docs/master/eloquent#querying-soft-deleted-models).
