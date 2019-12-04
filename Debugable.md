@@ -40,7 +40,7 @@ $productRepository->newQuery()
 Output:
 
 ```sql
-"SELECT * FROM products WHERE category_id = '123' OR brand_id = '456';"
+"SELECT * FROM "products" WHERE category_id = '123' OR brand_id = '456';"
 ```
 
 ---
