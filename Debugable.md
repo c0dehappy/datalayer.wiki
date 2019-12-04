@@ -44,4 +44,4 @@ Output:
 ```
 
 ---
-[🡄 Advanced queries](advanced-queries) | [Caching 🡆](caching)
+[🡄 Advanced queries](advanced-queries) | [Cacheable 🡆](cacheable)
