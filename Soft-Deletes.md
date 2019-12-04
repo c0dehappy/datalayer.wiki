@@ -84,4 +84,4 @@ if ($restored === null) {
 ```
 
 ---
-[🡄 Cacheable](cacheable) | [Source 🡆](https://github.com/c0dehappy/datalayer)
+[🡄 Cacheable](cacheable) | [Exit 🡆](https://github.com/c0dehappy/datalayer)
