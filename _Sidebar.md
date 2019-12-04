@@ -19,5 +19,5 @@
 7. [Advanced Queries](advanced-queries)
 8. Optional Traits 
    * [Debugable](debugable)
-   * [Caching](caching)
+   * [Cacheable](cacheable)
    * [Soft Deletes](soft-deletes)
