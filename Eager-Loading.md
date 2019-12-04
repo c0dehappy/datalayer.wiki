@@ -42,4 +42,4 @@ $repository->with('author.contacts');
 ```
 
 ---
-[🡄 Offset](offset) | [Soft Deletes 🡆](soft-deletes)
+[🡄 Offset](offset) | [Outputs 🡆](outputs)
