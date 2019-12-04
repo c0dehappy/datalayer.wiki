@@ -18,3 +18,6 @@
    * [Responses](responses)
    * [Operations with Queries](operations-with-queries)
 7. [Advanced Queries](advanced-queries)
+8. Traits
+   * [Debugable](debugable)
+   * [Soft Deletes](soft-deletes)
