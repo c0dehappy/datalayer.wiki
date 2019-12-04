@@ -3,7 +3,7 @@
 1. [Installation](installation)
 2. [Configuration](configuration)
 3. [Creating Repositories](creating-repositories)
-4. [Basic Usage](basic-usage)
+4. [Creating Caching Repositories](creating-caching-repositories)
 5. [Basic Operations](basic-operations)
 6. Queries
    * [Select Columns](select-columns)
