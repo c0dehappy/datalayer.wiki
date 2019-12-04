@@ -54,4 +54,4 @@ class CacheUserRepository extends CacheRepository
 Not implemented yet.
 
 ---
-[🡄 Creating Repositories](creating-repositories) | [Creating Caching Repositories 🡆](creating-caching-repositories)
+[🡄 Configuration](configuration) | [Creating Caching Repositories 🡆](creating-caching-repositories)
