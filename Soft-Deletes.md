@@ -66,7 +66,7 @@ Restore the trashed records.
 #### Syntax
 
 ```php
-public function restoreFromTrash(): self
+public function restoreFromTrash(): bool|null
 ```
 
 #### Example
@@ -76,7 +76,11 @@ $restored = $repository
     ->onlyTrashed()
     ->restoreFromTrash();
 
-echo $restored . ' records restored';
+if ($restored === null) {
+    echo 'No registers found';
+} elseif ($restored === true) {
+    echo 'Registers recovered';
+}
 ```
 
 ---
