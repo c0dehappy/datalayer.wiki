@@ -8,7 +8,7 @@ To create a Caching Repository class, you **must** to [create the Repository cla
 The Caching Repository class:
 
 ```php
-namespace App\Repositories\Users;
+namespace App\Repositories;
 
 use CodeHappy\DataLayer\CacheRepository;
 
