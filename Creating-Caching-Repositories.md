@@ -28,14 +28,16 @@ You must define the Caching Repository at `App\Providers\AppServiceProvider` cla
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use App\Repositories\UserRepository;
+use App\Repositories\CachingUserRepository;
 
 class AppServiceProvider extends ServiceProvider
 {
     public function register()
     {
-        $this->app->singleton(\App\Repositories\CachingUserRepository::class, function () {
-            $repository = app(\App\Repositories\UserRepository::class);
-            return new \App\Repositories\CachingUserRepository(
+        $this->app->singleton(CachingUserRepository::class, function () {
+            $repository = app(UserRepository::class);
+            return new CachingUserRepository(
                 $repository, 
                 $this->app['cache.store']
             );
