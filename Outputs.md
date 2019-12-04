@@ -145,4 +145,4 @@ foreach ($statuses as $status) {
 ```
 
 ---
-[🡄 Soft Deletes](soft-deletes) | [Aggregation 🡆](aggregation)
+[🡄 Offset](offset) | [Aggregation 🡆](aggregation)
