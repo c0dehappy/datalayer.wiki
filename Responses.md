@@ -1,3 +1,5 @@
 * [Outputs](outputs)
 * [Aggregation](aggregation)
-* [Caching](caching)
+
+---
+[🡄 Eager Loading](eager-loading) | [Operations with Queries 🡆](operations-with-queries)
