@@ -9,10 +9,13 @@ namespace App\Repositories;
 
 use CodeHappy\DataLayer\Repository;
 use CodeHappy\DataLayer\Traits\Cacheable;
+use App\Repositories\CachingUserRepository;
 
 class UserRepository extends Repository
 {
-    use Cacheable;
+    use Cacheable; // Add Trait
+
+    protected $cachingRepository = CachingUserRepository::class; // Declare your Caching Repository class name
 }
 ```
 
