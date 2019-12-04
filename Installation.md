@@ -13,6 +13,6 @@ composer require c0dehappy/datalayer
 ```
 
 ---
-[Configuration 🡆](configuration)
+[🡄 Home](home) | [Configuration 🡆](configuration)
 
 
