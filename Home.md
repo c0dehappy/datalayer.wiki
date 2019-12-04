@@ -3,7 +3,7 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
 1. [Installation](installation)
 2. [Configuration](configuration)
 3. [Creating Repositories](creating-repositories)
-4. [Basic Usage](basic-usage)
+4. [Creating Caching Repositories](creating-caching-repositories)
 5. Basic operations
    * [Insert a Row](insert-a-row)
    * [Update a Row](update-a-row)
