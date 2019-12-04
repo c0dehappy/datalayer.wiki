@@ -37,7 +37,7 @@ The DataLayer package is meant to provide you, the developer, with a set of tool
 7. [Advanced Queries](advanced-queries)
 8. Optional Traits
    * [Debugable](debugable)
-   * [Caching](caching)
+   * [Cacheable](cacheable)
    * [Soft Deletes](soft-deletes)
 
 I hope you enjoy it.
