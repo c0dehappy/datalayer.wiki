@@ -16,7 +16,7 @@ class CachingUserRepository extends CacheRepository
 {
      public function timeToLive(): int
      {
-          return 60; // You have to define the time to expire the cache
+          return 60; // You have to define the time in seconds to expire
      }
 }
 ```
