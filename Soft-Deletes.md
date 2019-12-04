@@ -84,4 +84,4 @@ if ($restored === null) {
 ```
 
 ---
-[🡄 Eager Loading](eager-loading) | [Outputs 🡆](outputs)
+[🡄 Cacheable](cacheable)
