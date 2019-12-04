@@ -1,6 +1,6 @@
 #### Usage
 
-Add the trait `CodeHappy\DataLayer\Traits\Debugable` into the repository:
+Add the trait `CodeHappy\DataLayer\Traits\Cacheable` into the repository:
 
 ```php
 <?php
@@ -8,22 +8,22 @@ Add the trait `CodeHappy\DataLayer\Traits\Debugable` into the repository:
 namespace App\Repositories;
 
 use CodeHappy\DataLayer\Repository;
-use CodeHappy\DataLayer\Traits\Debugable;
+use CodeHappy\DataLayer\Traits\Cacheable;
 
 class UserRepository extends Repository
 {
-    use Debugable;
+    use Cacheable;
 }
 ```
 
 #### Method
 
-To debugs your queries.
+To call the instance of `CodeHappy\DataLayer\CachingRepository`.
 
 #### Syntax
 
 ```php
-public function toSql(): string;
+public function cached(): CachingRepository;
 ```
 
 #### Example 
@@ -31,16 +31,10 @@ public function toSql(): string;
 PHP's way:
 
 ```php
-$productRepository->newQuery()
-    ->isEqualTo('category_id', 123)
-    ->orIsEqualTo('brand_id', 456)
-    ->toSql();
-```
-
-Output:
-
-```sql
-"SELECT * FROM products WHERE category_id = '123' OR brand_id = '456';"
+$productRepository->cached()
+    ->isEqualTo('store_id', 123456)
+    ->isBetween('order_date', '2019-11-29 00:00:00', '2019-11-29 23:59:59')
+    ->fetchFirst();
 ```
 
 ---
