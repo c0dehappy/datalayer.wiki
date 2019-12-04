@@ -3,49 +3,44 @@
 
 #### Manual
 
-Creates the Interface class:
+To create a Caching Repository class, you **must** to [create the Repository class](creating-repository) before.
 
-```php
-namespace App\Repositories\Users;
-
-use CodeHappy\DataLayer\Contracts\RepositoryInterface;
-
-interface UserRepositoryInterface extends RepositoryInterface
-{
-}
-```
-
-Creates the repository class:
-
-```php
-namespace App\Repositories\Users;
-
-use CodeHappy\DataLayer\Repository;
-use App\Repositories\Users\UserRepositoryInterface;
-use App\User;
-
-class UserRepository extends Repository implements UserRepositoryInterface
-{
-    public function model()
-    {
-         return User::class;
-    }
-}
-```
-
-If you want to create a Cache class:
+The Caching Repository class:
 
 ```php
 namespace App\Repositories\Users;
 
 use CodeHappy\DataLayer\CacheRepository;
 
-class CacheUserRepository extends CacheRepository
+class CachingUserRepository extends CacheRepository
 {
-     public abstract function timeToLive(): int
+     public function timeToLive(): int
      {
-          return 60; // in seconds
+          return 60; // You have to define the time to expire the cache
      }
+}
+```
+
+You must define the Caching Repository at `App\Providers\AppServiceProvider` class:
+
+```php
+<?php
+namespace App\Providers;
+
+use Illuminate\Support\ServiceProvider;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function register()
+    {
+        $this->app->singleton(\App\Repositories\CachingUserRepository::class, function () {
+            $repository = app(\App\Repositories\UserRepository::class);
+            return new \App\Repositories\CachingUserRepository(
+                $repository, 
+                $this->app['cache.store']
+            );
+        });
+    }
 }
 ```
 
