@@ -58,4 +58,4 @@ DELETE FROM users WHERE active = 0;
 ```
 
 ---
-[🡄 Caching](caching) | [Advanced Queries 🡆](advanced-queries)
+[🡄 Aggregation](aggregation) | [Advanced Queries 🡆](advanced-queries)
