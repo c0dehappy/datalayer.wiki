@@ -83,4 +83,4 @@ $rows = $repository
 ```
 
 ---
-[🡄 Caching](caching)
+[🡄 Caching](caching) | [Debugable 🡆](debugable)
