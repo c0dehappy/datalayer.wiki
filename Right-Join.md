@@ -7,6 +7,13 @@ public function rightJoin(string $table, string|array|Closure $relations): self;
 public function rightJoin(string $table, string $column1, string $column2): self;
 ```
 
+#### Alias
+
+```php
+public function rjoin(string $table, string|array|Closure $relations): self;
+public function rjoin(string $table, string $column1, string $column2): self;
+```
+
 #### Example 1
 
 PHP's way:
