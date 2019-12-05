@@ -4,14 +4,12 @@ This method defines a conditional relationship to another table in your query.
 
 ```php
 public function leftJoin(string $table, string|array|Closure $relations): self;
-public function leftJoin(string $table, string $column1, string $column2): self;
 ```
 
 #### Alias
 
 ```php
 public function ljoin(string $table, string|array|Closure $relations): self;
-public function ljoin(string $table, string $column1, string $column2): self;
 ```
 
 #### Example 1
@@ -63,21 +61,6 @@ SQL's Representation:
 ```sql
 LEFT JOIN
   orders ON orders.id = order_items.order_id
-```
-
-#### Example 4
-
-PHP's way:
-
-```php
-$repository->leftJoin('providers', 'providers.id', 'services.provider_id');
-```
-
-SQL's Representation:
-
-```sql
-LEFT JOIN
-  providers ON providers.id = services.provider_id
 ```
 
 ---
