@@ -1,3 +1,5 @@
+Avaliable for classes that extends `CodeHappy\DataLayer\Repository`.
+
 #### Usage
 
 ```php
