@@ -4,14 +4,12 @@ This method defines a relationship to another table in your query.
 
 ```php
 public function rightJoin(string $table, string|array|Closure $relations): self;
-public function rightJoin(string $table, string $column1, string $column2): self;
 ```
 
 #### Alias
 
 ```php
 public function rjoin(string $table, string|array|Closure $relations): self;
-public function rjoin(string $table, string $column1, string $column2): self;
 ```
 
 #### Example 1
@@ -63,21 +61,6 @@ SQL's Representation:
 ```sql
 RIGHT JOIN
   orders ON orders.id = order_items.order_id
-```
-
-#### Example 4
-
-PHP's way:
-
-```php
-$repository->rightJoin('providers', 'providers.id', 'services.provider_id');
-```
-
-SQL's Representation:
-
-```sql
-RIGHT JOIN
-  providers ON providers.id = services.provider_id
 ```
 
 ---
